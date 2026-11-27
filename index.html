@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjE0IiBmaWxsPSIjMDExNTNBIi8+PHBvbHlsaW5lIHBvaW50cz0iNTAsMTIgODQsMzEgODQsNjkgNTAsODggMTYsNjkgMTYsMzEgNTAsMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwRkZGRiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PGcgc3Ryb2tlPSIjMkE4RkE2IiBzdHJva2Utd2lkdGg9IjMiPjxsaW5lIHgxPSIxNiIgeTE9IjMxIiB4Mj0iNTAiIHkyPSI1MCIvPjxsaW5lIHgxPSI4NCIgeTE9IjMxIiB4Mj0iNTAiIHkyPSI1MCIvPjxsaW5lIHgxPSI1MCIgeTE9IjUwIiB4Mj0iNTAiIHkyPSI4OCIvPjwvZz48ZyBmaWxsPSIjMDBGRkZGIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjEyIiByPSI2Ii8+PGNpcmNsZSBjeD0iODQiIGN5PSIzMSIgcj0iNiIvPjxjaXJjbGUgY3g9Ijg0IiBjeT0iNjkiIHI9IjYiLz48Y2lyY2xlIGN4PSI1MCIgY3k9Ijg4IiByPSI2Ii8+PGNpcmNsZSBjeD0iMTYiIGN5PSI2OSIgcj0iNiIvPjxjaXJjbGUgY3g9IjE2IiBjeT0iMzEiIHI9IjYiLz48L2c+PC9zdmc+Cg==" type="image/svg+xml">
 <title>RMC Breaking Point</title>
-<meta name="description" content="RMC Breaking Point, la línea de Rocha Mendoza Consulting para el desarrollo de personas y equipos: capacitación, liderazgo consciente, talleres LEGO® Serious Play®, Points of You® y team building.">
+<meta name="description" content="RMC Breaking Point, la línea de Rocha Mendoza Consulting para el desarrollo de personas y equipos: capacitación, liderazgo consciente, talleres LEGO® Serious Play®, Points of You®, Insights Discovery® y team building.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700&display=swap">
@@ -128,12 +128,12 @@ a { color: inherit; }
 @media (max-width: 900px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); padding-block: 48px; gap: 40px; } }
 
 /* Stats */
-.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .stats div { padding: 30px 22px; border-left: 1px solid var(--line); }
 .stats div:first-child { border-left: 0; padding-left: 0; }
 .stats b { display: block; font-size: clamp(30px, 3.6vw, 44px); font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; line-height: 1.1; }
 .stats span { font-size: 14px; color: var(--muted); }
-@media (max-width: 760px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .stats div:nth-child(3) { border-left: 0; padding-left: 0; } .stats div:nth-child(n+3) { border-top: 1px solid var(--line); } }
+@media (max-width: 760px) { .stats { grid-template-columns: minmax(0, 1fr); } .stats div { border-left: 0 !important; padding-left: 0; padding-block: 22px; } }
 
 /* Sections */
 .section { padding-block: 96px; }
@@ -529,7 +529,7 @@ body.editing [data-edit]:focus { outline: 2px solid var(--cyan); background: col
       <div class="brand"><span class="brand-name"><b>RMC Breaking Point</b><span>Una línea de servicio de Rocha Mendoza Consulting</span></span></div>
       <div class="foot-meta">
         <span>© 2026 RMC. Todos los derechos reservados.</span>
-        <span>Capacitación · Liderazgo · Talleres · Team Building</span>
+        <span>Capacitación · Liderazgo · Talleres · Team Building · Insights Discovery</span>
         <button class="footer-admin" id="adminBtn" type="button" hidden>Acceso administrador</button>
         <button class="footer-admin" id="logoutBtn" type="button" hidden>Cerrar sesión</button>
       </div>
@@ -576,9 +576,9 @@ const DEF = {
   hero_eyebrow: "RMC Breaking Point",
   hero_t1: "La estrategia se decide en el consejo.",
   hero_t2: "Se ejecuta a través de tu gente.",
-  hero_lead: "RMC Breaking Point acompaña a las organizaciones en ese punto de quiebre donde las personas y los equipos necesitan evolucionar: capacitación, liderazgo consciente, talleres y team building en formato outdoor, indoor y virtual.",
+  hero_lead: "RMC Breaking Point acompaña a las organizaciones en ese punto de quiebre donde las personas y los equipos necesitan evolucionar: capacitación, liderazgo consciente, talleres, team building e Insights Discovery®, en formato outdoor, indoor y virtual.",
   interv_title: "Nuestras intervenciones",
-  interv_count: "4 servicios",
+  interv_count: "5 servicios",
 
   st1_n: "[XX]", st1_t: "empresas acompañadas",
   st2_n: "[XX,XXX]", st2_t: "colaboradores impactados",
@@ -600,7 +600,7 @@ const DEF = {
   w6: "Fortalecimiento continuo de la cultura organizacional",
 
   svc_eyebrow: "Servicios",
-  svc_title: "Cuatro servicios para desarrollar personas y equipos con impacto en el negocio",
+  svc_title: "Cinco servicios para desarrollar personas y equipos con impacto en el negocio",
 
   s0_title: "Capacitación corporativa",
   s0_short: "Programas de aprendizaje a la medida",
@@ -626,6 +626,12 @@ const DEF = {
   s3_b1: "Retos, competencias y simulaciones de negocio", s3_b2: "Labs de equipo para fortalecer la confianza", s3_b3: "Talleres creativos: pintura, cerámica, vision board, velas y totebags",
   s3_ideal: "integración, motivación y clima laboral.",
 
+  s4_title: "Efectividad del Talento con Insights Discovery®",
+  s4_short: "Descubre el ADN de tu talento para maximizar los resultados",
+  s4_desc: "Metodología global basada en colores que descifra el ADN de la organización para transformar el autoconocimiento en resultados medibles de negocio.",
+  s4_b1: "Ventas de alto impacto", s4_b2: "Servicio al cliente", s4_b3: "Sinergia, comunicación asertiva", s4_b4: "Conexión de equipos",
+  s4_ideal: "cerrar brechas de habilidades técnicas y humanas.",
+
   modes_eyebrow: "Modalidades",
   modes_title: "El mismo rigor, en el formato que tu operación necesita",
   modes_lead: "Todos los servicios se adaptan a la escala, ubicación y agenda de tu organización.",
@@ -644,11 +650,11 @@ const DEF = {
 
   lev_eyebrow: "Capacidades que desarrollamos",
   lev_title: "Cinco palancas que mueven el desempeño organizacional",
-  l1_t: "Comunicación", l1_p: "Escucha, claridad y coordinación entre áreas.",
-  l2_t: "Estrategia", l2_p: "Visión compartida y prioridades que todos entienden.",
-  l3_t: "Creatividad", l3_p: "Nuevas soluciones a problemas de negocio reales.",
+  l1_t: "Estrategia", l1_p: "Visión compartida y prioridades que todos entienden.",
+  l2_t: "Liderazgo", l2_p: "Líderes conscientes que inspiran y sostienen el cambio.",
+  l3_t: "Comunicación", l3_p: "Escucha, claridad y coordinación entre áreas.",
   l4_t: "Confianza", l4_p: "Apertura, responsabilidad y conversaciones difíciles bien llevadas.",
-  l5_t: "Liderazgo", l5_p: "Líderes conscientes que inspiran y sostienen el cambio.",
+  l5_t: "Creatividad", l5_p: "Nuevas soluciones a problemas de negocio reales.",
 
   media_eyebrow: "Experiencias",
   media_title: "Así trabajamos con los equipos",
@@ -665,14 +671,14 @@ const DEF = {
   p1_bio: "Más de 25 años de experiencia en banca, consultoría y tecnología.\nEspecialista en transformación financiera, innovación y sostenibilidad ASG. Ha sido CFO en empresas Fintech de procesamiento de pagos en Centroamérica y Latam, así como director en Deloitte, responsable del portafolio de riesgos de IBM, arquitecto empresarial de Oracle, además de colaborar como subdirector de finanzas para HSBC y auditor para Deloitte. Experiencia en proyectos de planeación financiera, tecnologías emergentes, RPA, gobierno de datos y talleres de innovación (certificado en LEGO® Serious Play®).",
   p2_role: "Asociada de Diseño y Desarrollo Organizacional, Experiencia del Cliente y Transformación Estratégica de Negocio",
   p2_name: "MAO Lic. Mercadotecnia Araceli Meza",
-  p2_bio: "Más de 20 años de experiencia en consultoría estratégica del cliente, liderazgo y transformación organizacional.\nEspecialista en diseño organizacional, experiencia del cliente y desarrollo de líderes y equipos de alto rendimiento. Ha liderado transformación organizacional, automatización y cultura centrada en el cliente para empresas globales en sectores financieros, salud, tecnología y manufactura. TEDx Speaker, LinkedIn Top Voice y coautora de 4 libros. Con experiencia implementando OKRs, KPIs, RPA, CRM, metodologías ágiles y estrategias de diferenciación en México y Latinoamérica.",
+  p2_bio: "Más de 20 años de experiencia en alta dirección, estrategia empresarial y transformación organizacional. Ex Chief Customer Officer (CXO) de GBM, con trayectoria en posiciones de liderazgo en empresas como MAPFRE y Grupo Salinas, Monitor en IPADE, docente en ITESM y UNAM. Especialista en experiencia del cliente, diseño organizacional, liderazgo y crecimiento empresarial. Creadora de Human Effect, un sistema de negocio que conecta estrategia, personas y comportamientos con resultados medibles. Certificada en Advanced Customer Experience Certification por la Universidad de Florida, TEDx Speaker, reconocida como LinkedIn Top Voice en 2023 y coautora de cuatro libros. Ha liderado iniciativas de transformación, innovación, automatización y desarrollo organizacional en México y Latinoamérica, además de participar como conferencista y docente en instituciones de prestigio.",
 
   faq_eyebrow: "Preguntas frecuentes",
   faq_title: "Lo que nos preguntan antes de empezar",
-  f1_q: "¿Cómo saben qué servicio necesita mi organización?",
+  f1_q: "¿Cómo saber qué servicio necesita mi organización?",
   f1_a: "Iniciamos con una sesión de diagnóstico para entender tus objetivos de negocio, el contexto del equipo y los síntomas que observas. Con esa información proponemos la solución, modalidad y duración adecuadas.",
   f2_q: "¿Qué es RMC Breaking Point?",
-  f2_a: "Es la línea de servicios de Rocha Mendoza Consulting dedicada al desarrollo de personas y equipos: capacitación corporativa, liderazgo consciente, talleres LEGO® Serious Play® y Points of You®, y team building.",
+  f2_a: "Es la línea de servicios de Rocha Mendoza Consulting dedicada al desarrollo de personas y equipos: capacitación corporativa, liderazgo consciente, talleres LEGO® Serious Play® y Points of You®, Insights Discovery® y team building.",
   f3_q: "¿Cómo miden el impacto?",
   f3_a: "Definimos indicadores desde el inicio: perfiles de liderazgo antes y después, compromisos de equipo y evaluación de transferencia del aprendizaje al puesto.",
   f4_q: "¿Trabajan con equipos remotos o en varias sedes?",
@@ -714,12 +720,13 @@ const PH_ICON = `<svg viewBox="0 0 160 80" aria-hidden="true" fill="none"><path 
 
 /* ---------- Page ---------- */
 function render() {
-  const SVC = [0, 1, 2, 3];
+  const SVC = [0, 1, 2, 3, 4];
   const svcCards = SVC.map((i) => `
     <article class="svc-card" id="servicio-${i + 1}">
       <span class="svc-num">0${i + 1}</span>
       ${E(`s${i}_title`, "h3")}
       ${i === 2 ? `<div class="svc-tags"><span>LEGO® Serious Play®</span><span>Points of You®</span></div>` : ""}
+      ${i === 4 ? `<div class="svc-tags"><span>Insights Discovery®</span></div>` : ""}
       ${E(`s${i}_desc`, "p")}
       <ul>${[1, 2, 3, 4].filter((b) => DEF[`s${i}_b${b}`]).map((b) => E(`s${i}_b${b}`, "li")).join("")}</ul>
       <p class="ideal"><b>Ideal para:</b> ${E(`s${i}_ideal`)}</p>
@@ -752,7 +759,7 @@ function render() {
           <a class="btn btn-cyan" data-link="contacto" target="_blank" rel="noopener">Agenda una sesión de diagnóstico sin costo <span aria-hidden="true">→</span></a>
           <a class="btn btn-line" href="#servicios">Explora nuestros servicios</a>
         </div>
-        <div class="methods"><span>Leadership Circle Profile™</span><span>LEGO® Serious Play®</span><span>Points of You®</span><span>Management 3.0</span><span>Agile HR</span></div>
+        <div class="methods"><span>Leadership Circle Profile™</span><span>LEGO® Serious Play®</span><span>Points of You®</span><span>Insights Discovery®</span><span>Management 3.0</span><span>Agile HR</span></div>
       </div>
       <aside class="interv">
         <div class="interv-head">${E("interv_title", "h2")}${E("interv_count")}</div>
@@ -766,7 +773,7 @@ function render() {
 
   <section aria-label="Cifras">
     <div class="wrap stats">
-      ${[1, 2, 3, 4].map((i) => `<div>${E(`st${i}_n`, "b")}${E(`st${i}_t`)}</div>`).join("")}
+      ${[1, 3, 4].map((i) => `<div>${E(`st${i}_n`, "b")}${E(`st${i}_t`)}</div>`).join("")}
     </div>
   </section>
 
